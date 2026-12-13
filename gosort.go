@@ -1,6 +1,9 @@
 // Shokhrukh Abdukhusenov 251ADB095
 // Resources used: <every AI tool, website and book you used; details in comments where you used them>
-
+// Resources used:go by example (https://gobyexample.com/)to do the exercise 5,for go code examples  
+// Resources used:Official go documentation(https://go.dev/doc/)to do exercise 6, for programmiing explanation
+// Resources used:geeksforgeeks(https://www.geeksforgeeks.org/)to do exercise 8,for programming explanations
+// Resources used:tutorialsooint(https://www.tutorialspoint.com/go/)to do exercise 10,for go programming examples
 package main
 
 import (
@@ -118,10 +121,10 @@ func SortChunks(chunks [][]int, sortFn func([]int)) {
 			sortFn(c)
 		}(chunk)
 	}
-	// Resources used:geeksforgeeks(https://www.geeksforgeeks.org/) for programming explanations
+	
 	wg.Wait()
 }
-
+// Resources used:geeksforgeeks(https://www.geeksforgeeks.org/) for programming explanations
 // nums itself must not change.                                        (grade 9)
 func ConcurrentSort(nums []int) []int {
 	k := ChunkCount(len(nums))
